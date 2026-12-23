@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wanderly | Explore More. Travel Better.</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <nav class="navbar">
+            <a href="#" class="logo">wanderly<span>.</span></a>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#destinations">Destinations</a></li>
+                <li><a href="#packages">Packages</a></li>
+                <li><a href="#bookings">My Bookings</a></li>
+            </ul>
+
+            <a href="#destinations" class="nav-btn">Explore Trips</a>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <p class="eyebrow">YOUR NEXT ADVENTURE STARTS HERE</p>
+
+            <h1>Discover places<br>you'll <span>never forget.</span></h1>
+
+            <p class="hero-description">
+                Find your perfect escape, explore beautiful destinations
+                and make memories that last a lifetime.
+            </p>
+
+            <a href="#destinations" class="primary-btn">Explore Destinations →</a>
+        </div>
+    </section>
+
+    <!-- Search Section -->
+    <section class="search-section">
+        <form id="searchForm" class="search-box">
+
+            <div class="search-field">
+                <label>Destination</label>
+                <input type="text" id="searchDestination"
+                    placeholder="Where do you want to go?">
+            </div>
+
+            <div class="search-field">
+                <label>Travel Date</label>
+                <input type="date" id="searchDate">
+            </div>
+
+            <div class="search-field">
+                <label>Travellers</label>
+                <select id="searchTravellers">
+                    <option value="1">1 Traveller</option>
+                    <option value="2" selected>2 Travellers</option>
+                    <option value="3">3 Travellers</option>
+                    <option value="4">4 Travellers</option>
+                    <option value="5">5 Travellers</option>
+                </select>
+            </div>
+
+            <button type="submit" class="search-btn">Search Trips</button>
+
+        </form>
+    </section>
+
+    <!-- Destinations -->
+    <section class="section" id="destinations">
+
+        <div class="section-heading">
+            <div>
+                <p class="eyebrow">EXPLORE THE WORLD</p>
+                <h2>Popular Destinations</h2>
+            </div>
+            <p>Find inspiration for your next journey.</p>
+        </div>
+
+        <div class="destination-grid" id="destinationGrid"></div>
+
+    </section>
+
+    <!-- Packages -->
+    <section class="section packages-section" id="packages">
+
+        <div class="section-heading">
+            <div>
+                <p class="eyebrow">HANDPICKED FOR YOU</p>
+                <h2>Explore Travel Packages</h2>
+            </div>
+            <p>Thoughtfully planned trips for every traveller.</p>
+        </div>
+
+        <div class="package-grid" id="packageGrid"></div>
+
+    </section>
+
+    <!-- My Bookings -->
+    <section class="section bookings-section" id="bookings">
+
+        <div class="section-heading">
+            <div>
+                <p class="eyebrow">YOUR JOURNEY</p>
+                <h2>My Bookings</h2>
+            </div>
+            <p>Manage all your travel reservations in one place.</p>
+        </div>
+
+        <div id="bookingList"></div>
+
+    </section>
+
+    <!-- Booking Modal -->
+    <div class="modal" id="bookingModal">
+
+        <div class="modal-content">
+            <button class="close-btn" id="closeModal">&times;</button>
+
+            <p class="eyebrow">PLAN YOUR JOURNEY</p>
+            <h2>Complete Your Booking</h2>
+
+            <form id="bookingForm">
+
+                <input type="hidden" id="packageId">
+
+                <label>Full Name</label>
+                <input type="text" id="customerName" placeholder="Enter your name" required>
+
+                <label>Email Address</label>
+                <input type="email" id="customerEmail" placeholder="Enter your email" required>
+
+                <label>Travel Date</label>
+                <input type="date" id="bookingDate" required>
+
+                <label>Number of Travellers</label>
+                <select id="bookingTravellers">
+                    <option value="1">1 Traveller</option>
+                    <option value="2">2 Travellers</option>
+                    <option value="3">3 Travellers</option>
+                    <option value="4">4 Travellers</option>
+                    <option value="5">5 Travellers</option>
+                </select>
+
+                <div class="booking-total">
+                    <span>Total Amount</span>
+                    <strong id="bookingTotal">₹0</strong>
+                </div>
+
+                <button type="submit" class="primary-btn full-btn">
+                    Confirm Booking
+                </button>
+
+            </form>
+        </div>
+
+    </div>
+
+    <!-- Booking Details Modal -->
+    <div class="modal" id="detailsModal">
+        <div class="modal-content">
+            <button class="close-btn" id="closeDetails">&times;</button>
+            <div id="bookingDetails"></div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <a href="#" class="logo">wanderly<span>.</span></a>
+        <p>Explore More. Travel Better.</p>
+        <p class="copyright">© 2026 Wanderly. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
